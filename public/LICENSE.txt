@@ -1,33 +1,44 @@
-Portal Commander - Proprietary Freeware License 1.0
-
+Portal Commander
 Copyright (c) 2026 Vitalii Balabanov. All rights reserved.
 
-This software ("Portal Commander") is NOT open source software. It is not licensed under any open source licence, including the MIT, GPL or any other licence that permits redistribution or modification.
+Proprietary Freeware License 1.0
 
-1. Permission
+1. Scope
 
-The copyright holder grants you a free, non-exclusive, non-transferable and revocable licence to download, install and use Portal Commander for personal, non-commercial purposes.
+This license applies to the software identified by the copyright holder or distributor as being licensed under it (the "Software"). The copyright holder granting this license is the "Licensor". The Software is licensed, not sold. It is proprietary and is not open-source or public-domain software. All rights not expressly granted are reserved.
 
-2. Restrictions
+2. Free use and redistribution
 
-You may not:
+The Licensor grants everyone a worldwide, non-exclusive, royalty-free license to download, install, copy and use the Software for any lawful purpose, including personal, educational, professional and commercial use.
 
-(a) use Portal Commander for commercial purposes, including in a business or organisation, for paid work, or to provide services to others;
-(b) copy, distribute, sublicense, sell, rent or publish the software or any part of it, except that you may keep one unmodified copy for personal backup;
-(c) modify, adapt, translate or create derivative works based on the software;
-(d) reverse engineer, decompile or disassemble the software, except where applicable law expressly does not allow this restriction;
-(e) remove or alter any copyright or licence notice.
+You may redistribute complete, unmodified copies of the Software free of charge, including for use by others in a business or organization. You must include this license and all copyright, attribution and third-party notices supplied with the Software, and may not charge a fee for the Software or represent yourself as its author or copyright holder. This permission does not grant rights to the Licensor's trademarks beyond those needed to identify the Software accurately.
 
-3. No warranty
+3. Restrictions
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTIES OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE COPYRIGHT HOLDER DOES NOT WARRANT THAT THE SOFTWARE WILL BE SECURE, ERROR-FREE, UNINTERRUPTED, OR COMPATIBLE WITH YOUR SYSTEM, OR THAT IT WILL NOT DAMAGE, ALTER OR DELETE DATA OR FILES. YOU ARE RESPONSIBLE FOR MAINTAINING BACKUPS.
+Except with the Licensor's prior written permission or to the extent applicable law does not permit these restrictions, you may not:
 
-4. Limitation of liability
+(a) modify, adapt, translate, patch, or create derivative works based on the Software;
+(b) reverse engineer, decompile, disassemble, or otherwise attempt to obtain its source code or internal implementation;
+(c) copy or use the Software's code, assets, or other protected material to create or distribute a clone or competing implementation;
+(d) sell, rent, sublicense, or distribute the Software for a fee, or distribute an altered or incomplete copy;
+(e) remove or alter copyright, license, attribution, or other proprietary notices.
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, LOSS OR DAMAGE, WHETHER DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL, INCLUDING LOSS OR CORRUPTION OF DATA OR FILES, LOSS OF PROFITS, BUSINESS INTERRUPTION, OR THE COST OF RECOVERY OR REPLACEMENT, ARISING OUT OF OR RELATED TO THE SOFTWARE, ITS USE OR INABILITY TO USE IT, UNDER ANY THEORY OF LIABILITY, INCLUDING CONTRACT, TORT OR NEGLIGENCE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+Nothing in this license restricts rights that cannot be limited by applicable law, including any applicable rights relating to interoperability. This license does not prohibit independently developed software that does not use the Software's protected material.
 
-NOTHING IN THIS LICENCE EXCLUDES OR LIMITS ANY WARRANTY, LIABILITY OR RIGHT THAT CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW. THESE LIMITATIONS MAY NOT APPLY TO YOU IN FULL.
+4. Third-party components
 
-5. Termination
+Third-party components included with the Software remain subject to their own license terms. Nothing in this license limits rights granted by those terms or overrides obligations imposed by them.
 
-This licence ends automatically if you break any of its terms. After it ends, you must delete all copies of the software.
+5. No warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTIES OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE SECURE, ERROR-FREE, UNINTERRUPTED, OR COMPATIBLE WITH YOUR SYSTEM, OR THAT IT WILL NOT DAMAGE, ALTER OR DELETE DATA OR FILES. YOU ARE RESPONSIBLE FOR MAINTAINING BACKUPS.
+
+6. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY CLAIM, LOSS OR DAMAGE, WHETHER DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL, INCLUDING LOSS OR CORRUPTION OF DATA OR FILES, LOSS OF PROFITS, BUSINESS INTERRUPTION, OR THE COST OF RECOVERY OR REPLACEMENT, ARISING OUT OF OR RELATED TO THE SOFTWARE, ITS USE OR INABILITY TO USE IT, UNDER ANY THEORY OF LIABILITY, INCLUDING CONTRACT, TORT OR NEGLIGENCE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+NOTHING IN THIS LICENSE EXCLUDES OR LIMITS ANY WARRANTY, LIABILITY OR RIGHT THAT CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW. THESE LIMITATIONS MAY NOT APPLY TO YOU IN FULL.
+
+7. Termination
+
+Your rights under this license terminate automatically if you violate its terms. Upon termination, you must stop using and distributing the Software and delete your copies, except where applicable law requires otherwise. Termination does not affect the rights of recipients who comply with this license.
