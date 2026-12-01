@@ -1,0 +1,33 @@
+Portal Commander - Freeware Licence for Personal Use
+
+Copyright (c) 2026 Vitalii Balabanov. All rights reserved.
+
+This software ("Portal Commander") is NOT open source software. It is not licensed under any open source licence, including the MIT, GPL or any other licence that permits redistribution or modification.
+
+1. Permission
+
+The copyright holder grants you a free, non-exclusive, non-transferable and revocable licence to download, install and use Portal Commander for personal, non-commercial purposes.
+
+2. Restrictions
+
+You may not:
+
+(a) use Portal Commander for commercial purposes, including in a business or organisation, for paid work, or to provide services to others;
+(b) copy, distribute, sublicense, sell, rent or publish the software or any part of it, except that you may keep one unmodified copy for personal backup;
+(c) modify, adapt, translate or create derivative works based on the software;
+(d) reverse engineer, decompile or disassemble the software, except where applicable law expressly does not allow this restriction;
+(e) remove or alter any copyright or licence notice.
+
+3. No warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTIES OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE COPYRIGHT HOLDER DOES NOT WARRANT THAT THE SOFTWARE WILL BE SECURE, ERROR-FREE, UNINTERRUPTED, OR COMPATIBLE WITH YOUR SYSTEM, OR THAT IT WILL NOT DAMAGE, ALTER OR DELETE DATA OR FILES. YOU ARE RESPONSIBLE FOR MAINTAINING BACKUPS.
+
+4. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, LOSS OR DAMAGE, WHETHER DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL, INCLUDING LOSS OR CORRUPTION OF DATA OR FILES, LOSS OF PROFITS, BUSINESS INTERRUPTION, OR THE COST OF RECOVERY OR REPLACEMENT, ARISING OUT OF OR RELATED TO THE SOFTWARE, ITS USE OR INABILITY TO USE IT, UNDER ANY THEORY OF LIABILITY, INCLUDING CONTRACT, TORT OR NEGLIGENCE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+NOTHING IN THIS LICENCE EXCLUDES OR LIMITS ANY WARRANTY, LIABILITY OR RIGHT THAT CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW. THESE LIMITATIONS MAY NOT APPLY TO YOU IN FULL.
+
+5. Termination
+
+This licence ends automatically if you break any of its terms. After it ends, you must delete all copies of the software.

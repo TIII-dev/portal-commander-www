@@ -1,0 +1,16 @@
+workspace: tiii
+app: portal-commander-www
+kind: static
+root: public
+targets:
+  dev:
+    port: 1 # Required by Shkipper; unused for static sites.
+    server: drh-mini
+    path: /var/www/portal-commander-www
+    domains: [portal-commander.test]
+  prod:
+    port: 1 # Required by Shkipper; unused for static sites.
+    server: tertium
+    path: /var/www/portal-commander-www
+    domains: [portal-commander.tiii.dev]
+
