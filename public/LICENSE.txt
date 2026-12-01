@@ -5,7 +5,7 @@ Proprietary Freeware License 1.1
 
 1. Scope
 
-This license applies to the software identified by the copyright holder or distributor as being licensed under it (the "Software"). The copyright holder granting this license is the "Licensor". The Software is licensed, not sold. It is proprietary and is not open-source or public-domain software. All rights not expressly granted are reserved.
+This license applies to the software identified by the copyright holder or an authorized distributor as being licensed under it (the "Software"). The copyright holder granting this license is the "Licensor". The Software is licensed, not sold. It is proprietary and is not open-source or public-domain software. All rights not expressly granted are reserved.
 
 2. Free use and redistribution
 
