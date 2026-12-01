@@ -1,7 +1,7 @@
 Portal Commander
 Copyright (c) 2026 Vitalii Balabanov. All rights reserved.
 
-Proprietary Freeware License 1.0
+Proprietary Freeware License 1.1
 
 1. Scope
 
@@ -9,9 +9,11 @@ This license applies to the software identified by the copyright holder or distr
 
 2. Free use and redistribution
 
-The Licensor grants everyone a worldwide, non-exclusive, royalty-free license to download, install, copy and use the Software for any lawful purpose, including personal, educational, professional and commercial use.
+The Licensor grants everyone a worldwide, non-exclusive, royalty-free license to download, install, copy and use the Software for any lawful purpose, including personal, educational, professional and commercial use, on any number of devices.
 
 You may redistribute complete, unmodified copies of the Software free of charge, including for use by others in a business or organization. You must include this license and all copyright, attribution and third-party notices supplied with the Software, and may not charge a fee for the Software or represent yourself as its author or copyright holder. This permission does not grant rights to the Licensor's trademarks beyond those needed to identify the Software accurately.
+
+The Licensor and redistributors may request or accept voluntary donations, provided that payment is not required to download, use or receive the Software.
 
 3. Restrictions
 
@@ -29,16 +31,20 @@ Nothing in this license restricts rights that cannot be limited by applicable la
 
 Third-party components included with the Software remain subject to their own license terms. Nothing in this license limits rights granted by those terms or overrides obligations imposed by them.
 
-5. No warranty
+5. Support and updates
+
+The Licensor is not obligated to provide technical support, maintenance, updates or future versions. Any separate support agreement and rights that cannot be excluded under applicable law are unaffected.
+
+6. No warranty
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTIES OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE SECURE, ERROR-FREE, UNINTERRUPTED, OR COMPATIBLE WITH YOUR SYSTEM, OR THAT IT WILL NOT DAMAGE, ALTER OR DELETE DATA OR FILES. YOU ARE RESPONSIBLE FOR MAINTAINING BACKUPS.
 
-6. Limitation of liability
+7. Limitation of liability
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY CLAIM, LOSS OR DAMAGE, WHETHER DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL, INCLUDING LOSS OR CORRUPTION OF DATA OR FILES, LOSS OF PROFITS, BUSINESS INTERRUPTION, OR THE COST OF RECOVERY OR REPLACEMENT, ARISING OUT OF OR RELATED TO THE SOFTWARE, ITS USE OR INABILITY TO USE IT, UNDER ANY THEORY OF LIABILITY, INCLUDING CONTRACT, TORT OR NEGLIGENCE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 NOTHING IN THIS LICENSE EXCLUDES OR LIMITS ANY WARRANTY, LIABILITY OR RIGHT THAT CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW. THESE LIMITATIONS MAY NOT APPLY TO YOU IN FULL.
 
-7. Termination
+8. Termination
 
 Your rights under this license terminate automatically if you violate its terms. Upon termination, you must stop using and distributing the Software and delete your copies, except where applicable law requires otherwise. Termination does not affect the rights of recipients who comply with this license.
